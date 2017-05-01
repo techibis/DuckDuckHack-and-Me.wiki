@@ -1,8 +1,8 @@
-IMAGE GOES HERE
+[[http://gomiamitech.com/ddg/ideas.jpg]]
 
 * Overview
 
-The DuckDuckGo Community is a way that DuckDuckGo opens the door to everyone to take part in the excitement that is DuckDuckGo
+The DuckDuckGo Community is one company's way of opening the door to everyone to take part in the excitement that is DuckDuckGo and its mission of search with privacy.  I am most excited about being able to collaborate and hopefully grow the size of the community, and the features that it releases.  This document includes a list of ideas that I am presenting for your consideration. 
 
 * Humble Suggestions
 
@@ -10,89 +10,105 @@ Upon examination of the current process and community, I have identified a few a
 
 
 ** 1. DuckDuckHack HomePage Layout
-
+The DuckDuckHack homepage has a great design, with lots of white space, icons, and large images allowing for a clean, easy to understand page.  In the case where a user visits the page for the first time, it is not very clear what DuckDuckHack is, nor what contributions are possible.  This results in a high level of page abandonment.
 [[http://gomiamitech.com/ddg/homepage.JPG]]
 
 *** 1a. Suggestions
-- Include logo
-- Open with a short 2-4 minute video
-[[http://gomiamitech.com/ddg/video.JPG]]
+- For the user thinking: "Is this website legit?"
+One of the first concerns of a first time visitor is whether the DuckDuckHack site is a legitimate and endorsed by DuckDuckGo themselves.  It could be misinterpreted as a website for people who want to do some black hat hacking on the platform.  An easy way to settle this concern, is to have a consistent official look and feel to all your sites.  If you add a similar logo as the one that we see on DuckDuckGo, then it will help legitimize the site in the eyes of the visitors.
+- For the user thinking: "What can I do at DuckDuckHack?"
+Create a quick and simple way for a user to find out what DuckDuckHack is all about.  There are many awesome videos on the DuckDuckHack Vimeo channel, but the average length is 18 minutes.  These step by step walkthroughs are useful as the second video that the user watches.  Alternatively, the first video they see needs to be a 2-4 minute show and tell about what is an instant answer, and what does each type look like to the public.  Once they see what a Spice, Goodies, Fathead or Longtail example result page looks like, they can be directed to other videos for further details. This show and tell video needs to be front and center on the DuckDuckHack homepage.
+[[http://gomiamitech.com/ddg/video2.JPG]]
 
-- Make text more inclusive and in second person
+- For the user thinking: "Is this something old and defunct?"
+Use counters to show how active the website is, and how much activity there is on the site.  Consider something like this:
+[[http://gomiamitech.com/ddg/counters.jpg]]
+
+- For the user thinking: "Are you talking about me hacking?"
+
+Make text more inclusive and in second person.  Right now you use third person:
 [[http://gomiamitech.com/ddg/inclusive.JPG]]
 
+This phrasing makes the visitor feel like you are talking about the DuckDuckHack community over there, that they are not part of, and know little about.  Consider instead a very minor wording change, using more inclusive phrasing, and talking directly to the user.
+#+BEGIN_EXAMPLE 
+The DuckDuckHack Community is looking for people like you to help us improve search results with Instant Answers.
+#+END_EXAMPLE
+
+
 *** 1b. Benefit
-The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+    The changes suggested in this section will convert more browsers into members of the DuckDuckHack community.  These changes are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
 
 
 
 
 ** 2. DuckDuckHack Get Started Page
 
+The main call to action buttons on the DuckDuckHack funnel the user to this Get Started Page.  For someone new to the site, they are just getting to know what Spice, Goodies, Fathead or Longtail mean.  Stepping in to a task requires understanding of work in progress, and of someone else's goal and vision.  I believe that letting people find their passion and build answers about a topic that they have a genuine interest in, leads to more personal gratification.  And this feeling is what keeps the developers coming back.
+
 [[http://gomiamitech.com/ddg/getstarted.JPG]]
 
 [[http://gomiamitech.com/ddg/fourtypes.JPG]]
 
 *** 2a. Suggestions
-- Include logo
-- Open with a short 2-4 minute video
-- Make text more inclusive and in second person
+Show examples of each path that the user may take, and let the user choose:
+- Start a new Spice, Goodies, Fathead, or Longtail
+- Collaborate on a task towards work in progress or current issues
+- Jump in and test what is on the QA Staging server (more on this on point 3 below).
 
 *** 2b. Benefit
-The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+Drive the website visitor further down the path of becoming an active participant in the DuckDuckHack community.  With a clear sense of direction, users will take actions to start projects today.
 
 
 
 
 
 ** 3. Open Testing to All
-
+Imagine a member of the DuckDuckHack community waiting at a bus stop for a few minutes, and being able to spend that time wisely by testing a newly completed feature on the Staging server.  The documentation explains how to write automated unit tests, and that they can only be tested by the leaders, but do those tests ever really cover most of the live use cases?  By opening testing to the world, people can start using a new feature on the staging server and reporting any issues they find before the feature goes live.  All that is needed is a list of items ready to test, and then people can go and test to their little heart's desire.  
 [[http://gomiamitech.com/ddg/review.JPG]]
 
 *** 3a. Suggestions
-- Include logo
-- Open with a short 2-4 minute video
-- Make text more inclusive and in second person
+Let the DuckDuckHack community test new features, to help uncover use cases:
+- Functional Testing - Manual and automated tests to see if the feature works as designed
+- Performance Testing - Manual and automated (with tool) tests to see how a feature responds 
+- Usability Testing - Accept questions and answers from the testing community, identifying if a instant answer feature is hard to understand.
 
 *** 3b. Benefit
-The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+With the inclusion of a Beta/Staging site, many more testing options are now possible.  By increasing the testing phase of any product, you decrease the risk of finding issues while in production.
 
 
 
 
 ** 4. Forum Categories QuickLink
-
+My biggest frustration when using the forum is figuring out how to get to the list of sections or categories.  By default, the forum links take you to the most important area, but it is hard to find out what is out there.  
 [[http://gomiamitech.com/ddg/categories.JPG]]
 
 *** 4a. Suggestions
-- Include logo
-- Open with a short 2-4 minute video
-- Make text more inclusive and in second person
+- Create a 'See all Categories' button, or a quicklinks bar that will let you jump to an available category.
 
 *** 4b. Benefit
-The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+Communication not only helps users clear any doubts or issues they may experience, but it also fosters a sense of community.  By allowing a clear vision of the categories available, the users will be able to find more of their questions already answered online.  And a clear understanding will allow users to be most productive.
 
 
 
 
 
 ** 5. Codio Integration
-
+Setting up a working environment with codio is quick and easy.  The videos and documentation help a user setup their environment in little time.  I feel like we need to go a step further and show how to use this environment with each of a Spice, Goodies, Fathead and Longtail. 
 [[http://gomiamitech.com/ddg/codio_fork.png]]
 
 *** 5a. Suggestions
-- Include logo
-- Open with a short 2-4 minute video
-- Make text more inclusive and in second person
+Show examples of each path that the user may take, and let the user choose:
+- Start a new Spice, Goodies, Fathead, or Longtail
 
 *** 5b. Benefit
-The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+The additional examples helps to lower the barrier to entry and allows the user to start being productive faster.
 
 
 
 
 
 ** 6. Address Bar Inconsistencies
+As one navigates through the DuckDuckHack site, the URL changes unexpectantly.  This makes the user feel like he was a victim of link hijacking.  
 
 [[http://gomiamitech.com/ddg/urlchange.JPG]]
 
@@ -103,35 +119,41 @@ The changes suggested herein will convert more browsers into members of the Duck
 [[http://gomiamitech.com/ddg/urlforum.JPG]]
 
 *** 6a. Suggestions
-- Include logo
-- Open with a short 2-4 minute video
-- Make text more inclusive and in second person
+- Include logo and/or consistent header that confirms that these sites are officially part of DuckDuckGo. 
+- Stick to subdomains instead of going to a totally different domain (duck.co) 
 
 
 *** 6b. Benefit
-The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
-
+Making people trust your site as credible will help with conversion and turning website visitors into active participants in the DuckDuckHack community.
 
 
 
 
 ** 7. Reach More of the Developer Community at Large
-
-More developers need to know that they can do this.
+Additional exposure for the DuckDuckHack community will allow it to grow much faster.  There are several ways to get the word out, and many are totally free.
+[[http://gomiamitech.com/ddg/hackathon.jpg]]
 
 *** 7a. Suggestions
-- Include logo
-- Open with a short 2-4 minute video
-- Make text more inclusive and in second person
-
+- Participate in more Tech Events
+As a public speaker, I love the opportunity to represent DuckDuckGo and promote the DuckDuckHack community
+- Coordinate with meetups and coding schools to have simultaneous hackathons across the globe
+With just a few emails (and optionally some swag), you may recruit a large workforce to propel the company forward.  Often you do not even have to give any prizes, people just want to be listed on a leaderboard somewhere and get bragging rights. 
+- Sponsor more hackathons
+We need hackers, and they are sitting at hackathons across the country.  Sponsor hackathons to get the word out and give more exposure to  APIs.
+- Run contests to gamify the contribution process
+Think XPrize but with a smaller dollar prize. 
+- Schedule events that people can join us for a particular purpose on a particular date
+Think of having a calendar full of fun things like DuckDuckHack Testing days, or DuckDuckHack Fathead Day, where people all agree to build a new Fathead.
 
 *** 7b. Benefit
-The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+There are people everywhere who want to use their software development skills to a noble cause.  By having more opportunities to learn about DuckDuckHack, more and more users will happily participate.
 
 
 
 
+* Conclusion
 
+There are many different ways to push the DuckDuckHack community forward, as described above.  It all comes down to sitting down and taking action.  That is where I come in.  Collaborate with me, and let's do this!
 
 
 
