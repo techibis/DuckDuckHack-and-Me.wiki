@@ -60,37 +60,54 @@ And this is just the top 10 most popular services on the Apretaste platform.  Th
 
 ## How it Works
 
-Apretaste connects 
-Apretaste integrates with APIs
+A member of the Apretaste open source community works to develop new services for the over 40,000 users on the island.  A  developer creates an Apretaste service to find information and make it available to the Cuban people, very similarly to how DuckDuckHack features are built.
+
+A developer may chose to:
+- Integrate to a web API to make calls in realtime for each request
+- Screen scrape data from websites where no integration tools exist
+- Create a data repository which brings a specific result to a request
+- Search our database and return a result set for a particular request
 
 # Let's Integrate Apretaste and DuckDuckGo!
 
-This is some sample text where I will write some amazing thoughts and ideas and that will be read by some pretty cool people.
+We know that users of Apretaste do web searches more than anything else.  We also know that each email user can only receive a limited number of kilobytes of email data before they get cut off by the Cuban email service provider for exceeding their quota.  That is where instant answers comes in.  With instant answers, a Cuban web search request can generate a short answer, using little bandwidth, and not requiring visiting multiple links.
+
+This is a major game changer for Cubans.  Now they can get information, and drill deeper into a subject matter, learning more without using all their bandwidth quota.  This empowers the Cuban people even more.
+
+One big piece of this project will be translating much of the information into Spanish.  This will play a big role in taking Instant Answer internationally, especially since so many countries speak spanish.  Not all the current Instant Answers need to be translated.  Content should be prioritized based on usability abroad and currently popularity.
 
 ## Impact
 
-This is some sample text where I will write some amazing thoughts and ideas and that will be read by some pretty cool people.
+Knowledge is power.  And when the internet is your only source of knowledge, connecting to the exact answer that you are looking for becomes even more important.  Just imagine what people can do with this information:
+- Currency conversion is a daily activity since Cuba has two different currencies
+- Looking up cheat sheets is a huge thing, especially since the US department of commerce allows Cubans to charge for programming services to US companies.
+- Learn about the current economic indicators for countries around the world.
+- Learn new words in English to communicate with US companies and have new lucrative opportunities.
+- Use recipes to learn how to use the limited ingredients that they have, and make something creative to eat.
+- and so much more!
 
 ## Return on Investment (ROI)
 
-This is some sample text where I will write some amazing thoughts and ideas and that will be read by some pretty cool people.
+Since Apretaste has more equivalent page views from Cuba than anything that is recorded over a browser, integrating it with DuckDuckGo puts our content, and our company front and center on the island, the leader in web search in Cuba.  Simultaneously, there is a huge market here in the US of companies who want to expand to the new market of Cuba, and communicate with the Cuban people.  Imagine taking advantage of those two facts and being the only company in the world that can effectively serve advertising to Cubans.  Advertisers would pay big bucks to penetrate this market.  And in terms of advertising to the Cuban market, DuckDuckGo can instantly position itself **way ahead** of Google or any other advertising network.
+
+# Target Audience
+
+Cuba has a population of more than 11 million people across the island.  Already 40,000 of these are registered users of Apretaste and their web searches will automatically be funneled through DuckDuckGo upon completion of this project.  Our user base is growing quickly, and each of them have been active within the last 30 days.
 
 # Risks
 
-This is some sample text where I will write some amazing thoughts and ideas and that will be read by some pretty cool people.
+There are multiple risks when working with Cuba.  The government of Cuba is communist and strictly controls its people.  This can create some annoying hurdles to overcome.  Nevertheless, the Cuban people have a strong need for information and the demand for internet data keeps growing.
 
 ## New Laws
 
-This is some sample text where I will write some amazing thoughts and ideas and that will be read by some pretty cool people.
+Many of the laws related to internet use and advertising were written over 50 years ago.  They are vague and subject to interpretation.  This creates a risk that requires some research and possibly legal advice.  Additionally, the US government has an embargo with Cuba and some restrictions exist on the US side as well.
+
+In the past 30 days, Cuba released a notice that they have formed a new committee within the Cuban government to write a series of laws and restriction regarding internet access and internet censorship.  This could be a game changer.  But to date no information is available about what kind of restrictions they are putting into place.
 
 ## Censorship
 
-This is some sample text where I will write some amazing thoughts and ideas and that will be read by some pretty cool people.
+Most of the email servers on the island are run by the government and they have the ability to block the sending and receiving of messages at any time.  This may affect the success of this project.  Apretaste cycles through a series of from email addresses and email server IP addresses to remedy this situation.
 
 # Project Preview
 
-This is where we talk about what it will take to make this work.
-
-`This is where code appears 
-a=a+1
-1234567890`
+This project will be completed in multiple phases.  The first phase is to translate instant answers.  The second phase is to integrate into Apretaste.  For further details about the project plan, visit this document:  [https://github.com/techibis/DuckDuckHack-and-Me/wiki/DuckDuckHack-Project-Plan](https://github.com/techibis/DuckDuckHack-and-Me/wiki/DuckDuckHack-Project-Plan)
