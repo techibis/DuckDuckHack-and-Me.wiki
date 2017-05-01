@@ -1,33 +1,137 @@
 IMAGE GOES HERE
 
-# Overview
+* Overview
 
 The DuckDuckGo Community is a way that DuckDuckGo opens the door to everyone to take part in the excitement that is DuckDuckGo
 
-# Humble Suggestions
+* Humble Suggestions
 
 Upon examination of the current process and community, I have identified a few areas where I feel that we can step things up a notch, as they say, and go from good to great.  These areas are detailed in the sections below.  
 
 
-## DuckDuckHack HomePage Layout
+** 1. DuckDuckHack HomePage Layout
 
-### Suggestions
+[[http://gomiamitech.com/ddg/homepage.JPG]]
 
+*** 1a. Suggestions
+- Include logo
+- Open with a short 2-4 minute video
+[[http://gomiamitech.com/ddg/video.JPG]]
 
-### Benefit
+- Make text more inclusive and in second person
+[[http://gomiamitech.com/ddg/inclusive.JPG]]
+
+*** 1b. Benefit
 The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
 
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
-[[http://gomiamitech.com/ddg/homepage.JPG]]
+
+
+
+** 2. DuckDuckHack Get Started Page
+
+[[http://gomiamitech.com/ddg/getstarted.JPG]]
+
+[[http://gomiamitech.com/ddg/fourtypes.JPG]]
+
+*** 2a. Suggestions
+- Include logo
+- Open with a short 2-4 minute video
+- Make text more inclusive and in second person
+
+*** 2b. Benefit
+The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+
+
+
+
+
+** 3. Open Testing to All
+
+[[http://gomiamitech.com/ddg/review.JPG]]
+
+*** 3a. Suggestions
+- Include logo
+- Open with a short 2-4 minute video
+- Make text more inclusive and in second person
+
+*** 3b. Benefit
+The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+
+
+
+
+** 4. Forum Categories QuickLink
+
+[[http://gomiamitech.com/ddg/categories.JPG]]
+
+*** 4a. Suggestions
+- Include logo
+- Open with a short 2-4 minute video
+- Make text more inclusive and in second person
+
+*** 4b. Benefit
+The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+
+
+
+
+
+** 5. Codio Integration
+
+[[http://gomiamitech.com/ddg/codio_fork.png]]
+
+*** 5a. Suggestions
+- Include logo
+- Open with a short 2-4 minute video
+- Make text more inclusive and in second person
+
+*** 5b. Benefit
+The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+
+
+
+
+
+** 6. Address Bar Inconsistencies
+
+[[http://gomiamitech.com/ddg/urlchange.JPG]]
+
+
+[[http://gomiamitech.com/ddg/urldocks.JPG]]
+
+
+[[http://gomiamitech.com/ddg/urlforum.JPG]]
+
+*** 6a. Suggestions
+- Include logo
+- Open with a short 2-4 minute video
+- Make text more inclusive and in second person
+
+
+*** 6b. Benefit
+The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+
+
+
+
+
+** 7. Reach More of the Developer Community at Large
+
+More developers need to know that they can do this.
+
+*** 7a. Suggestions
+- Include logo
+- Open with a short 2-4 minute video
+- Make text more inclusive and in second person
+
+
+*** 7b. Benefit
+The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+
+
+
+
+
 
 
 
