@@ -11,6 +11,7 @@ Upon examination of the current process and community, I have identified a few a
 
 ** 1. DuckDuckHack HomePage Layout
 The DuckDuckHack homepage has a great design, with lots of white space, icons, and large images allowing for a clean, easy to understand page.  In the case where a user visits the page for the first time, it is not very clear what DuckDuckHack is, nor what contributions are possible.  This results in a high level of page abandonment.
+
 [[http://gomiamitech.com/ddg/homepage.JPG]]
 
 *** 1a. Suggestions
@@ -18,10 +19,13 @@ The DuckDuckHack homepage has a great design, with lots of white space, icons, a
 One of the first concerns of a first time visitor is whether the DuckDuckHack site is a legitimate and endorsed by DuckDuckGo themselves.  It could be misinterpreted as a website for people who want to do some black hat hacking on the platform.  An easy way to settle this concern, is to have a consistent official look and feel to all your sites.  If you add a similar logo as the one that we see on DuckDuckGo, then it will help legitimize the site in the eyes of the visitors.
 - For the user thinking: "What can I do at DuckDuckHack?"
 Create a quick and simple way for a user to find out what DuckDuckHack is all about.  There are many awesome videos on the DuckDuckHack Vimeo channel, but the average length is 18 minutes.  These step by step walkthroughs are useful as the second video that the user watches.  Alternatively, the first video they see needs to be a 2-4 minute show and tell about what is an instant answer, and what does each type look like to the public.  Once they see what a Spice, Goodies, Fathead or Longtail example result page looks like, they can be directed to other videos for further details. This show and tell video needs to be front and center on the DuckDuckHack homepage.
+
 [[http://gomiamitech.com/ddg/video2.JPG]]
 
 - For the user thinking: "Is this something old and defunct?"
-Use counters to show how active the website is, and how much activity there is on the site.  Consider something like this:
+Use counters to show how active the website is, and how much activity there is on the site.
+
+Consider something like this:
 [[http://gomiamitech.com/ddg/counters.jpg]]
 
 - For the user thinking: "Are you talking about me hacking?"
@@ -79,7 +83,8 @@ With the inclusion of a Beta/Staging site, many more testing options are now pos
 
 
 ** 4. Forum Categories QuickLink
-My biggest frustration when using the forum is figuring out how to get to the list of sections or categories.  By default, the forum links take you to the most important area, but it is hard to find out what is out there.  
+My biggest frustration when using the forum is figuring out how to get to the list of sections or categories.  By default, the forum links take you to the most important area, but it is hard to find out what is out there.
+  
 [[http://gomiamitech.com/ddg/categories.JPG]]
 
 *** 4a. Suggestions
@@ -94,6 +99,7 @@ Communication not only helps users clear any doubts or issues they may experienc
 
 ** 5. Codio Integration
 Setting up a working environment with codio is quick and easy.  The videos and documentation help a user setup their environment in little time.  I feel like we need to go a step further and show how to use this environment with each of a Spice, Goodies, Fathead and Longtail. 
+
 [[http://gomiamitech.com/ddg/codio_fork.png]]
 
 *** 5a. Suggestions
@@ -131,6 +137,7 @@ Making people trust your site as credible will help with conversion and turning 
 
 ** 7. Reach More of the Developer Community at Large
 Additional exposure for the DuckDuckHack community will allow it to grow much faster.  There are several ways to get the word out, and many are totally free.
+
 [[http://gomiamitech.com/ddg/hackathon.jpg]]
 
 *** 7a. Suggestions
