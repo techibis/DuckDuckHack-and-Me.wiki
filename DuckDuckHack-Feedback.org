@@ -1,1 +1,33 @@
-Ibis Arrastia
+IMAGE GOES HERE
+
+# Overview
+
+The DuckDuckGo Community is a way that DuckDuckGo opens the door to everyone to take part in the excitement that is DuckDuckGo
+
+# Humble Suggestions
+
+Upon examination of the current process and community, I have identified a few areas where I feel that we can step things up a notch, as they say, and go from good to great.  These areas are detailed in the sections below.  
+
+
+## DuckDuckHack HomePage Layout
+
+### Suggestions
+
+
+### Benefit
+The changes suggested herein will convert more browsers into members of the DuckDuckHack community.  They are focused on creating a feeling of inclusion, empowering the user with a feeling that they can do this.  Additionally, the change in content lowers the barrier to entry by offering a clearer answer to the questions: What, When, and How.
+
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+[[http://gomiamitech.com/ddg/homepage.JPG]]
+
+
+
