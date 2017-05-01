@@ -11,6 +11,7 @@ But it is not as easy as one may think.  You can't just write a webpage targetin
 Very few Cubans have access to the internet, and those that do, find it too expensive to use everyday.  Due to a combination of infrastructure limitations and government regulations, it is very hard to go online.  Those that do, have slow bandwidth and limited time to browse the web and find what they need.  
 
 ## Cuba's Wifi Hotspots
+![](http://gomiamitech.com/ddg/Access-to-Wi-Fi.jpg)
 
 Nevertheless, Cubans thirst for knowledge and a connection to the world abroad.  They travel miles and miles to one of the government run wifi locations.  These are usually public parks with no seating.  There, they pay the equivalent of $2 USD per hour of wifi usage, which is outrageous considering that the average Cuban only makes the equivalent of $20 USD a month in salary.  Unfortunately connectivity is slow and laggy, and Cubans have to spend most of the hour just waiting for a page to load.  Yet, Cubans persist to get access to the information available throughout the world.
 
@@ -69,6 +70,7 @@ A developer may chose to:
 - Search our database and return a result set for a particular request
 
 # Let's Integrate Apretaste and DuckDuckGo!
+![](http://gomiamitech.com/ddg/ddg-logo-wide.png)
 
 We know that users of Apretaste do web searches more than anything else.  We also know that each email user can only receive a limited number of kilobytes of email data before they get cut off by the Cuban email service provider for exceeding their quota.  That is where instant answers comes in.  With instant answers, a Cuban web search request can generate a short answer, using little bandwidth, and not requiring visiting multiple links.
 
@@ -77,6 +79,7 @@ This is a major game changer for Cubans.  Now they can get information, and dril
 One big piece of this project will be translating much of the information into Spanish.  This will play a big role in taking Instant Answer internationally, especially since so many countries speak spanish.  Not all the current Instant Answers need to be translated.  Content should be prioritized based on usability abroad and currently popularity.
 
 ## Impact
+![](http://gomiamitech.com/ddg/impact.jpg)
 
 Knowledge is power.  And when the internet is your only source of knowledge, connecting to the exact answer that you are looking for becomes even more important.  Just imagine what people can do with this information:
 - Currency conversion is a daily activity since Cuba has two different currencies
@@ -91,23 +94,29 @@ Knowledge is power.  And when the internet is your only source of knowledge, con
 Since Apretaste has more equivalent page views from Cuba than anything that is recorded over a browser, integrating it with DuckDuckGo puts our content, and our company front and center on the island, the leader in web search in Cuba.  Simultaneously, there is a huge market here in the US of companies who want to expand to the new market of Cuba, and communicate with the Cuban people.  Imagine taking advantage of those two facts and being the only company in the world that can effectively serve advertising to Cubans.  Advertisers would pay big bucks to penetrate this market.  And in terms of advertising to the Cuban market, DuckDuckGo can instantly position itself **way ahead** of Google or any other advertising network.
 
 # Target Audience
+![](http://gomiamitech.com/ddg/cubamap.png)
 
-Cuba has a population of more than 11 million people across the island.  Already 40,000 of these are registered users of Apretaste and their web searches will automatically be funneled through DuckDuckGo upon completion of this project.  Our user base is growing quickly, and each of them have been active within the last 30 days.
+Cuba has a population of more than 11 million people across the island.  Already 40,000 of these are registered users of Apretaste and their web searches will automatically be funneled through DuckDuckGo upon completion of this project.  Our user base is growing quickly, and each of them have been active within the last 30 days.  
+
+Additionally, there are other countries with similar email-only restrictions that may also benefit from such an integration.
+![](http://gomiamitech.com/ddg/enjoy.jpg)
 
 # Risks
 
 There are multiple risks when working with Cuba.  The government of Cuba is communist and strictly controls its people.  This can create some annoying hurdles to overcome.  Nevertheless, the Cuban people have a strong need for information and the demand for internet data keeps growing.
 
 ## New Laws
+![](http://gomiamitech.com/ddg/grab.jpg)
 
 Many of the laws related to internet use and advertising were written over 50 years ago.  They are vague and subject to interpretation.  This creates a risk that requires some research and possibly legal advice.  Additionally, the US government has an embargo with Cuba and some restrictions exist on the US side as well.
 
-In the past 30 days, Cuba released a notice that they have formed a new committee within the Cuban government to write a series of laws and restriction regarding internet access and internet censorship.  This could be a game changer.  But to date no information is available about what kind of restrictions they are putting into place.
+In the past 30 days, Cuba released a notice that they have formed a new committee within the Cuban government to write a series of laws and restrictions regarding internet access and internet censorship.  This could be a game changer.  But to date no information is available about what kind of restrictions they are putting into place.
 
 ## Censorship
 
 Most of the email servers on the island are run by the government and they have the ability to block the sending and receiving of messages at any time.  This may affect the success of this project.  Apretaste cycles through a series of from email addresses and email server IP addresses to remedy this situation.
 
 # Project Preview
+![](http://gomiamitech.com/ddg/Translation.jpg)
 
 This project will be completed in multiple phases.  The first phase is to translate instant answers.  The second phase is to integrate into Apretaste.  For further details about the project plan, visit this document:  [https://github.com/techibis/DuckDuckHack-and-Me/wiki/DuckDuckHack-Project-Plan](https://github.com/techibis/DuckDuckHack-and-Me/wiki/DuckDuckHack-Project-Plan)
